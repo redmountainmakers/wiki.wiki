@@ -24,6 +24,9 @@ Start by matching the blade to the curve. Then, follow these tips:
 
 The more you use a band saw, the more versatile you’ll find it, and the better you’ll become with it.
 
+* [Links for use instructions]()
+* [Manual](https://github.com/redmountainmakers/wiki/blob/main/wiki/pdfs/Kity-613.pdf)
+
 ## Safety
 * Safety stuff - TBD
 
