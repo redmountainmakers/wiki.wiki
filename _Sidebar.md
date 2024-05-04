@@ -38,7 +38,7 @@
 
 ### Governance
 
-*   [Bylaws](Bylaws)
+*   [Bylaws](https://www.redmountainmakers.org/resources/Documents/New%202024%20ByLaws%20-%20Passed%202024-04-09.pdf)
 *   [Standing Rules]()
 *   [Do‐ocracy](Do‐ocracy)
 *   [Board of Directors & Leadership](Board-of-Directors-&-Leadership)
