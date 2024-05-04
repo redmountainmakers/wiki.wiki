@@ -4,7 +4,7 @@ The miter saw, a.k.a chop saw or drop saw, is a power tool commonly used to make
 ## Table of Contents
 - [Safety](#safety)
 - [General Use](#general-use)
-
+- [User Manual](#user-manual)
 ## Safety
 
 - Ensure that the workpiece is securely held against the fence or table and/or clamped down to prevent movement during cutting. This helps maintain control and prevents accidents. 
@@ -41,3 +41,6 @@ The miter saw, a.k.a chop saw or drop saw, is a power tool commonly used to make
 - The miter saw has a black pin at the back to lock. This usually is not locked, but in case it is, pull the pin out to release the miter saw.
 
 If you have any further questions or need additional information, please feel free to ask in the Discord or if anyone is present in the space.
+
+## User Manual
+* [Manual](pdfs/MiterSaw_DW713.pdf)
